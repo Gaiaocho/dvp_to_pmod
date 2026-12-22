@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "dvptopmod") (type "KiCad") (uri "${KIPRJMOD}/dvptopmod.pretty") (options "") (descr "dvptopmod project footprints"))
+)
